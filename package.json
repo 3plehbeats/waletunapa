@@ -1,0 +1,9 @@
+{
+  "name": "waletunapa",
+  "version": "1.0.0",
+  "scripts": {
+    "start": "concurrently \""npm run start-backend\"" \""npm run start-frontend\""",
+    "start-backend": "node backend/server.js",
+    "start-frontend": "npm start --prefix frontend"
+  }
+}
